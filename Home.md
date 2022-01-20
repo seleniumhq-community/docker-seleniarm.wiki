@@ -1,1 +1,1 @@
-Welcome to the docker-selenium wiki!
+[Things to do](https://github.com/seleniarm/docker-selenium/wiki/Things-to-do)
