@@ -22,4 +22,4 @@ upstream	https://github.com/SeleniumHQ/docker-selenium.git (fetch)
 upstream	https://github.com/SeleniumHQ/docker-selenium.git (push)
 ```
 
-Afterwards, see [[]].
+Afterwards, see [[[Sync Changes from Upstream](https://github.com/seleniumhq-community/docker-seleniarm/wiki/Sync-Changes-from-Upstream)]].
