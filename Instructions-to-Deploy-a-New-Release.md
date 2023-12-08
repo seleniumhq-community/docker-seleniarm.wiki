@@ -51,3 +51,12 @@ git pull upstream trunk
 git pull upstream tmp
 ```
 
+- Resolve any conflicts using `git add`
+
+- Commit the changes and push
+
+```
+git commit -am "Merging from upstream"
+git push origin tmp
+```
+
