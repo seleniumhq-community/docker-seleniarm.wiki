@@ -1,6 +1,6 @@
 This documentation is intended for maintainers in order to sync changes from upstream and then deploy a new release.
 
-## Sync from upstream
+## Initial Setup
 
 - Make sure docker-seleniarm is cloned
 
@@ -24,6 +24,14 @@ upstream	https://github.com/SeleniumHQ/docker-selenium.git (fetch)
 upstream	https://github.com/SeleniumHQ/docker-selenium.git (push)
 ```
 
+## Sync from upstream
+
+- Before pulling from upstream, make sure the working copy is up to date from the fork:
+
+```
+git pull
+```
+
 - Create a temporary branch to pull upstream changes into:
 
 ```
@@ -37,5 +45,9 @@ git pull upstream trunk
 ```
 
 
+- Now, pull changes from the upstream repo
 
-- 
+```
+git pull upstream tmp
+```
+
