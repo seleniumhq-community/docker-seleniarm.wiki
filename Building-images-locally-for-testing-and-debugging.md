@@ -3,14 +3,12 @@ The normal build process, the one that uses `make`, builds the images for all 3 
 ## Build the Base image
 
 ```
-VERSION=4.16.0 bash build-locally.sh base_multi
+RELEASE=selenium-4.16.0 VERSION=4.16.1 bash build-locally.sh base_multi
 ```
 
 This is the same as running the following command:
 
 ```
-cd Base && docker buildx build --platform linux/arm64 --build-arg NAME=seleniarm --build-arg VERSION=4.16.0 -t seleniarm/base:4.16.0-20231209 
+cd Base && docker buildx build --platform linux/arm64 --build-arg NAME=seleniarm --build-arg RELEASE=selenium-4.16.0 --build-arg VERSION=4.16.1 -t seleniarm/base:4.16.1-20231209 .
 ```
-
-
 
