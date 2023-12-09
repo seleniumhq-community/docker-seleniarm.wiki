@@ -6,3 +6,11 @@ The normal build process, the one that uses `make`, builds the images for all 3 
 VERSION=4.16.0 bash build-locally.sh base_multi
 ```
 
+This is the same as running the following command:
+
+```
+cd Base && docker buildx build --platform linux/arm64 --build-arg NAME=seleniarm --build-arg VERSION=4.16.0 -t seleniarm/base:4.16.0-20231209 
+```
+
+
+
